@@ -2,7 +2,7 @@
 // - Navigations: network-first (always get the latest HTML when online), fall back to cache offline.
 // - Static assets: stale-while-revalidate (instant from cache, refreshed in the background).
 // This keeps the app fully offline while making updates appear on the next load.
-const CACHE = 'ponte-v3';
+const CACHE = 'ponte-v4';
 const ASSETS = [
   './',
   './index.html',
